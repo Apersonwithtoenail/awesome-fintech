@@ -98,6 +98,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Polygon.io](https://polygon.io/) – Real-time and historical financial market data APIs.
 - [Eulerpool](https://eulerpool.com/financial-data-api) – Financial data API for equities, ETFs, crypto, forex, bonds, and macroeconomic datasets.
 - [Quandl (Nasdaq Data Link)](https://data.nasdaq.com/) – Economic and financial datasets.
+- [Global Payment Processing Fees Dataset (2026)](https://github.com/feeflow-hq/global-payment-fees-2026) – Open CC BY 4.0 JSON and CSV benchmark dataset of global payment gateway fees, 107 FX corridors, regional Stripe and PayPal rate cards, marketplace categories, POS terminals, and BNPL schedules.
 
 ## Fraud, Risk & Compliance
 
